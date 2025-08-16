@@ -1,0 +1,99 @@
+/* Scrollbar untuk Firefox */
+* {
+  scrollbar-width: thin; /* auto, thin, none */
+  scrollbar-color: #1e40af #f1f1f1; /* thumb color | track color */
+}
+
+/* Scrollbar untuk Chrome, Edge, Safari */
+::-webkit-scrollbar {
+  width: 12px; /* Lebar scrollbar */
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1; /* Warna background track */
+  border-radius: 6px;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #1e40af; /* Warna scrollbar */
+  border-radius: 6px;
+  border: 3px solid #f1f1f1; /* Memberi padding di sekitar thumb */
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: #2563eb; /* Warna saat hover */
+}
+
+#mainContent {
+  transition: margin-left 0.3s ease;
+}
+
+.sidebar-collapsed {
+  width: 80px !important;
+}
+
+.sidebar-collapsed ul li a span {
+  display: none;
+}
+
+.sidebar-collapsed img {
+  width: 40px;
+  height: 40px;
+}
+
+.sidebar-collapsed h3,
+.sidebar-collapsed p {
+  display: none;
+}
+
+@media (min-width: 768px) {
+  #mainContent {
+    margin-left: 16rem;
+  }
+
+  #mainContent.expanded {
+    margin-left: 80px;
+  }
+}
+    
+/* Sidebar Styling */
+#sidebar {
+  background: linear-gradient(180deg, #1d4ed8, #1e40af);
+  color: white;
+}
+
+#sidebar .nav-link {
+  color: #e5e7eb;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+#sidebar .nav-link:hover {
+  background-color: rgba(255, 255, 255, 0.15);
+  transform: translateX(4px);
+}
+
+#sidebar .nav-link.active {
+  background-color: rgba(255, 255, 255, 0.3);
+  color: white !important;
+}
+
+/* Card hover effect */
+.hover-card {
+  transition: all 0.3s ease;
+}
+
+.hover-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Navbar scroll effect */
+.scrolled {
+  background-color: #1e40af !important;
+  transition: background-color 0.3s ease;
+}
+
+.scrolled h1 {
+  color: white !important;
+}

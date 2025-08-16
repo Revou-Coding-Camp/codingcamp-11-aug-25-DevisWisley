@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Devis Wisley - Web Developer & Digital Creator</title>
+
+  <!-- Meta Tags SEO -->
+  <meta name="title" content="Devis Wisley - Web Developer & Digital Creator">
+  <meta name="description" content="Devis Wisley adalah pengembang web dan kreator konten digital yang fokus pada aplikasi modern menggunakan HTML, CSS, JS, React, dan Tailwind CSS. Kunjungi portofolio digital di deviswisley.github.io.">
+  <meta name="keywords" content="Devis Wisley, Web Developer, Frontend, Backend, React, Tailwind CSS, HTML, CSS, JavaScript, Portfolio, UI/UX">
+  <meta name="author" content="Devis Wisley">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://deviswisley.github.io/">
+  <meta property="og:title" content="Devis Wisley - Web Developer & Digital Creator">
+  <meta property="og:description" content="Devis Wisley adalah pengembang web dan kreator konten digital. Kunjungi portofolio digitalnya di deviswisley.github.io.">
+  <meta property="og:image" content="https://deviswisley.github.io/assets/image/about.jpg">
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:url" content="https://deviswisley.github.io/">
+  <meta property="twitter:title" content="Devis Wisley - Web Developer & Digital Creator">
+  <meta property="twitter:description" content="Devis Wisley adalah pengembang web dan kreator konten digital. Kunjungi portofolio digitalnya di deviswisley.github.io.">
+  <meta property="twitter:image" content="https://deviswisley.github.io/assets/image/about.jpg">
+
+  <!-- Favicon -->
+  <link rel="icon" href="https://deviswisley.github.io/assets/image/about.jpg" type="image/png">
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <!-- SweetAlert2 -->
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  <!-- AOS CSS -->
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <!-- Custom CSS -->
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body class="bg-gray-100 flex flex-col min-h-screen" id="body">
+
+<!-- Sidebar -->
+<nav id="sidebar" class="w-64 p-3 fixed top-0 left-0 h-screen flex flex-col justify-between overflow-y-auto transition-all duration-300 transform -translate-x-full md:translate-x-0 z-50 shadow-lg">
+  <div>
+    <div class="flex flex-col items-center mb-6" data-aos="fade-down">
+      <img src="https://deviswisley.github.io/assets/image/about.jpg" alt="Profile" class="rounded-full w-24 h-24 shadow-lg ring-4 ring-white">
+      <h3 class="mt-3 text-lg font-bold flex items-center gap-1">
+        Devis Wisley <i class="fa-solid fa-circle-check text-green-400"></i>
+      </h3>
+      <p class="text-sm opacity-80">@deviswisley</p>
+    </div>
+    <ul class="nav flex-column gap-2" data-aos="fade-right">
+      <li><a href="#home" class="nav-link flex items-center gap-2 p-2 rounded active"><i class="fa-solid fa-house"></i> <span>Beranda</span></a></li>
+      <li><a href="#profile" class="nav-link flex items-center gap-2 p-2 rounded"><i class="fa-solid fa-id-card"></i> <span>Profil Kami</span></a></li>
+      <li><a href="#portfolio" class="nav-link flex items-center gap-2 p-2 rounded"><i class="fa-solid fa-briefcase"></i> <span>Projek</span></a></li>
+      <li><a href="#skills" class="nav-link flex items-center gap-2 p-2 rounded"><i class="fa-solid fa-chart-simple"></i> <span>Skill</span></a></li>
+      <li><a href="#contact" class="nav-link flex items-center gap-2 p-2 rounded"><i class="fa-solid fa-envelope"></i> <span>Kontak Kami</span></a></li>
+    </ul>
+  </div>
+</nav>
+
+<div id="overlay" class="fixed inset-0 bg-black bg-opacity-50 hidden z-40 md:hidden"></div>
+
+<!-- Main Content -->
+<div id="mainContent" class="flex-grow flex flex-col md:ml-64 transition-all duration-300">
+  <!-- Navbar -->
+  <nav id="navbar" class="bg-white shadow-lg px-4 py-3 flex justify-between items-center sticky top-0 z-40 transition-colors duration-300" data-aos="fade-down">
+    <div class="flex items-center gap-3">
+      <button id="toggleSidebar" class="btn btn-primary">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+      <h1 class="text-lg font-bold m-0 text-blue-700">Devis Wisley Situmorang</h1>
+    </div>
+    <div class="flex items-center gap-3">
+      <img src="https://deviswisley.github.io/assets/image/about.jpg" class="rounded-circle border border-gray-300" alt="Admin" width="40" height="40">
+    </div>
+  </nav>
+
+  <div class="flex-grow">
+    <!-- Home -->
+    <section id="home" class="bg-gradient-to-r from-blue-600 to-blue-800 text-white flex items-center justify-center min-h-[70vh] px-4" data-aos="zoom-in">
+      <div class="text-center max-w-2xl">
+        <h1 id="welcomeText" class="text-4xl font-bold mb-3">Welcome to Admin Dashboard</h1>
+        <p class="text-lg opacity-90">Menampilkan karya-karya terbaik dalam pengembangan web dan teknologi informasi.</p>
+      </div>
+    </section>
+
+    <!-- Profile -->
+    <section id="profile" class="bg-white rounded-lg shadow hover-card container mx-auto my-10 p-6" data-aos="fade-up">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 items-center">
+        <div class="flex justify-center" data-aos="fade-right">
+          <img src="https://deviswisley.github.io/assets/image/about.jpg" alt="Logo" class="rounded-lg shadow-lg max-w-md">
+        </div>
+        <div data-aos="fade-left">
+          <h2 class="text-3xl font-bold mb-4 text-blue-700">Our Profile</h2>
+          <p class="mb-4 text-gray-700">
+            Devis Wisley adalah pengembang web dan kreator konten digital yang fokus pada aplikasi modern menggunakan HTML, CSS, JS, React, dan Tailwind CSS. Website <a href="http://deviswisley.github.io/" class="text-blue-600 underline" target="_blank">deviswisley.github.io</a> menampilkan portofolio proyek dan karya digital.
+          </p>
+          <h3 class="text-xl font-semibold text-blue-600">Visi</h3>
+          <p class="mb-4">
+            Menjadi pengembang web profesional yang menciptakan aplikasi inovatif, modern, dan user-friendly, serta berbagi ilmu melalui karya digital.
+          </p>
+          <h3 class="text-xl font-semibold text-blue-600">Misi</h3>
+          <ul class="list-disc ps-5 space-y-1 text-gray-700">
+            <li>Mengembangkan proyek web berkualitas tinggi.</li>
+            <li>Memberikan pengalaman pengguna terbaik.</li>
+            <li>Berbagi pengetahuan melalui konten edukatif.</li>
+            <li>Terus berinovasi mengikuti tren teknologi terkini.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio -->
+    <section id="portfolio" class="bg-white rounded-lg shadow hover-card container mx-auto my-10 p-6" data-aos="fade-up">
+      <h2 class="text-3xl font-bold mb-6 text-blue-700 text-center">Portfolio</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+
+        <!-- Portfolio Item 1 -->
+        <div class="bg-gray-100 rounded-lg shadow hover:scale-105 transition overflow-hidden flex flex-col h-full" data-aos="zoom-in">
+          <img src="image/deviswisley.png" alt="Project 1" class="w-full h-48 cover">
+          <div class="p-4 flex flex-col justify-between flex-grow">
+            <div>
+              <h3 class="text-xl font-bold mb-2">Devis Wisley - Portfolio</h3>
+              <p class="text-gray-700 mb-3">Selamat datang di portofolio online Devis Wisley Situmorang, seorang mahasiswa Fakultas Ilmu Komputer Universitas Katolik Santo Thomas yang bersemangat dalam dunia pengembangan perangkat lunak. Dengan pengalaman lebih dari satu tahun, Devis menguasai berbagai teknologi mulai dari pengembangan aplikasi Android, pengembangan web menggunakan HTML, CSS, JavaScript, ReactJS, NextJS, hingga pengembangan game dan rekayasa perangkat lunak menggunakan C++, C#, Dart, dan banyak lagi.<br><br>Portofolio ini menampilkan berbagai proyek yang telah dikerjakan, sertifikasi yang diperoleh, serta keterampilan teknis yang dimiliki. Devis juga aktif dalam komunitas pengembang dan selalu bersemangat untuk belajar serta berkolaborasi dalam proyek-proyek teknologi terbaru.</p>
+              <div class="flex items-center gap-2 mb-3">
+                <img src="https://github.com/tandpfun/skill-icons/raw/main/icons/Bootstrap.svg" alt="Bootstrap" class="w-6 h-6">
+                <img src="https://github.com/tandpfun/skill-icons/raw/main/icons/CSS.svg" alt="CSS" class="w-6 h-6">
+                <img src="https://github.com/tandpfun/skill-icons/raw/main/icons/HTML.svg" alt="HTML" class="w-6 h-6">
+                <img src="https://github.com/tandpfun/skill-icons/raw/main/icons/JavaScript.svg" alt="JavaScript" class="w-6 h-6">
+                <img src="https://github.com/tandpfun/skill-icons/raw/main/icons/Markdown-Dark.svg" alt="Markdown" class="w-6 h-6">
+                <img src="https://github.com/tandpfun/skill-icons/raw/main/icons/SVG-Dark.svg" alt="SVG" class="w-6 h-6">
+                <img src="https://github.com/tandpfun/skill-icons/raw/main/icons/TailwindCSS-Dark.svg" alt="TailwindCSS" class="w-6 h-6">
+              </div>
+            </div>
+            <div class="flex gap-2 mt-auto">
+              <a href="https://deviswisley.github.io/" class="btn btn-sm btn-primary flex-1"><i class="fa-solid fa-eye me-1"></i> Demo</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Portfolio Item 2 -->
+        <div class="bg-gray-100 rounded-lg shadow hover:scale-105 transition overflow-hidden flex flex-col h-full" data-aos="zoom-in">
+          <img src="image/codingindo.png" alt="Project 2" class="w-full h-48 cover">
+          <div class="p-4 flex flex-col justify-between flex-grow">
+            <div>
+              <h3 class="text-xl font-bold mb-2">CodingIndo</h3>
+              <p class="text-gray-700 mb-3">CodingIndo adalah situs web yang menawarkan berbagai alat praktis dan tutorial untuk pengembang web, terutama yang berfokus pada HTML, CSS, JavaScript, dan framework modern seperti ReactJS dan Next.js. Situs ini menyediakan konverter, editor teks, dan koleksi proyek open-source yang dapat membantu Anda meningkatkan keterampilan pengembangan web Anda. Dengan antarmuka yang ramah pengguna, CodingIndo juga menampilkan portofolio pribadi pengembang dan menawarkan cara untuk mendukung proyek melalui donasi.</p>
+              <div class="flex items-center gap-2 mb-3">
+                <img src="https://github.com/tandpfun/skill-icons/raw/main/icons/Bootstrap.svg" alt="Bootstrap" class="w-6 h-6">
+                <img src="https://github.com/tandpfun/skill-icons/raw/main/icons/CSS.svg" alt="CSS" class="w-6 h-6">
+                <img src="https://github.com/tandpfun/skill-icons/raw/main/icons/HTML.svg" alt="HTML" class="w-6 h-6">
+                <img src="https://icons.veryicon.com/png/o/business/vscode-program-item-icon/json-5.png" alt="JSON" class="w-6 h-6">
+                <img src="https://github.com/tandpfun/skill-icons/raw/main/icons/JavaScript.svg" alt="JavaScript" class="w-6 h-6">
+                <img src="https://github.com/tandpfun/skill-icons/raw/main/icons/Markdown-Dark.svg" alt="Markdown" class="w-6 h-6">
+                <img src="https://github.com/tandpfun/skill-icons/raw/main/icons/SVG-Dark.svg" alt="SVG" class="w-6 h-6">
+                <img src="https://github.com/tandpfun/skill-icons/raw/main/icons/TailwindCSS-Dark.svg" alt="TailwindCSS" class="w-6 h-6">
+                <img src="https://cdn1.iconfinder.com/data/icons/hawcons/32/699748-icon-102-document-file-xml-1024.png" alt="XML" class="w-6 h-6">
+              </div>
+            </div>
+            <div class="flex gap-2 mt-auto">
+              <a href="https://codingindo.vercel.app/" class="btn btn-sm btn-primary flex-1"><i class="fa-solid fa-eye me-1"></i> Demo</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Portfolio Item 3 -->
+        <div class="bg-gray-100 rounded-lg shadow hover:scale-105 transition overflow-hidden flex flex-col h-full" data-aos="zoom-in">
+          <img src="image/cek-khodam-online.png" alt="Project 3" class="w-full h-48 cover">
+          <div class="p-4 flex flex-col justify-between flex-grow">
+            <div>
+              <h3 class="text-xl font-bold mb-2">Cek Khodam Online – Temukan Khodam dalam Dirimu</h3>
+              <p class="text-gray-700 mb-3">Cek Khodam Online adalah aplikasi web ringan yang memungkinkan pengguna untuk "memeriksa" keberadaan khodam—makhluk mistis dalam budaya Indonesia—dalam diri mereka. Dengan memasukkan nama lengkap, aplikasi ini akan menampilkan nama khodam yang dikaitkan dengan pengguna. Aplikasi ini dikembangkan oleh Devis Wisley Situmorang dan sepenuhnya bersifat hiburan, tanpa unsur mistis atau ritual. Tidak ada data pribadi yang disimpan, menjadikannya aman dan menyenangkan untuk dicoba bersama teman.</p>
+              <div class="flex items-center gap-2 mb-3">
+                <img src="https://github.com/tandpfun/skill-icons/raw/main/icons/Bootstrap.svg" alt="Bootstrap" class="w-6 h-6">
+                <img src="https://github.com/tandpfun/skill-icons/raw/main/icons/CSS.svg" alt="CSS" class="w-6 h-6">
+                <img src="https://github.com/tandpfun/skill-icons/raw/main/icons/HTML.svg" alt="HTML" class="w-6 h-6">
+                <img src="https://github.com/tandpfun/skill-icons/raw/main/icons/JavaScript.svg" alt="JavaScript" class="w-6 h-6">
+                <img src="https://github.com/tandpfun/skill-icons/raw/main/icons/Markdown-Dark.svg" alt="Markdown" class="w-6 h-6">
+                <img src="https://github.com/tandpfun/skill-icons/raw/main/icons/SVG-Dark.svg" alt="SVG" class="w-6 h-6">
+                <img src="https://github.com/tandpfun/skill-icons/raw/main/icons/TailwindCSS-Dark.svg" alt="TailwindCSS" class="w-6 h-6">
+              </div>
+            </div>
+            <div class="flex gap-2 mt-auto">
+              <a href="https://cek-khodam-online-peach.vercel.app/" class="btn btn-sm btn-primary flex-1"><i class="fa-solid fa-eye me-1"></i> Demo</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Portfolio Item 4 -->
+        <div class="bg-gray-100 rounded-lg shadow hover:scale-105 transition overflow-hidden flex flex-col h-full" data-aos="zoom-in">
+          <img src="image/quote-generator.png" alt="Project 4" class="w-full h-48 cover">
+          <div class="p-4 flex flex-col justify-between flex-grow">
+            <div>
+              <h3 class="text-xl font-bold mb-2">Quote Generator</h3>
+              <p class="text-gray-700 mb-3">Tampilan aplikasi desktop "Quote Generator" yang sederhana dan elegan. Aplikasi ini menampilkan kotak teks dengan instruksi dalam bahasa Indonesia: "Klik tombol di bawah atau menu File → Generate Quote untuk mendapatkan kutipan!". Di bagian bawah terdapat tombol hijau bertuliskan Generate Quote untuk menghasilkan kutipan baru.</p>
+              <div class="flex items-center gap-2 mb-3">
+                <img src="https://github.com/tandpfun/skill-icons/raw/main/icons/Python-Dark.svg" alt="Python" class="w-6 h-6">
+              </div>
+            </div>
+            <div class="flex gap-2 mt-auto">
+              <a href="https://github.com/DevisWisley/Quotes-Generator" class="btn btn-sm btn-primary flex-1"><i class="fa-brands fa-github me-1"></i> Source Code</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Portfolio Item 5 -->
+        <div class="bg-gray-100 rounded-lg shadow hover:scale-105 transition overflow-hidden flex flex-col h-full" data-aos="zoom-in">
+          <img src="image/quote-generator.png" alt="Project 5" class="w-full h-48 cover">
+          <div class="p-4 flex flex-col justify-between flex-grow">
+            <div>
+              <h3 class="text-xl font-bold mb-2">Flappy Bird</h3>
+              <p class="text-gray-700 mb-3">Tampilan awal permainan Flappy Bird versi sederhana. Game ini menampilkan sebuah kotak kuning sebagai burung, yang harus melewati rintangan berupa pipa vertikal berwarna hijau neon di atas latar belakang hitam. Di pojok kiri atas terdapat skor dengan nilai awal Score: 0. Pemain harus menjaga burung tetap terbang dan menghindari tabrakan dengan pipa untuk meningkatkan skor.</p>
+              <div class="flex items-center gap-2 mb-3">
+                <img src="https://github.com/tandpfun/skill-icons/raw/main/icons/Lua-Dark.svg" alt="Lua" class="w-6 h-6">
+                <img src="https://avatars.githubusercontent.com/u/283107?s=280&v=4" alt="LÖVE" class="w-6 h-6">
+              </div>
+            </div>
+            <div class="flex gap-2 mt-auto">
+              <a href="https://github.com/DevisWisley/Flappy-Bird" class="btn btn-sm btn-primary flex-1"><i class="fa-brands fa-github me-1"></i> Source Code</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Portfolio Item 6 -->
+        <div class="bg-gray-100 rounded-lg shadow hover:scale-105 transition overflow-hidden flex flex-col h-full" data-aos="zoom-in">
+          <img src="https://github.com/DevisWisley/Kalkulator-Sederhana/raw/main/screenshot.png" alt="Project 6" class="w-full h-48 cover">
+          <div class="p-4 flex flex-col justify-between flex-grow">
+            <div>
+              <h3 class="text-xl font-bold mb-2">Aplikasi Kalkulator</h3>
+              <p class="text-gray-700 mb-3">Tampilan aplikasi kalkulator sederhana dengan desain antarmuka yang menarik. Latar belakang hitam membuat tombol berwarna cerah lebih menonjol: tombol merah untuk Clear (C) dan Delete (DEL), tombol oranye untuk operasi matematika seperti persen, akar, pangkat, dan pembagian, tombol biru untuk angka 0–9, serta tombol hijau untuk hasil (=). Di bagian atas terdapat layar putih yang menampilkan angka input, dalam contoh gambar menunjukkan angka 10.</p>
+              <div class="flex items-center gap-2 mb-3">
+                <img src="https://github.com/tandpfun/skill-icons/raw/main/icons/Java-Dark.svg" alt="Java" class="w-6 h-6">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Apache_NetBeans_Logo.svg/120px-Apache_NetBeans_Logo.svg.png" alt="Apache Netbeans" class="w-6 h-6">
+              </div>
+            </div>
+            <div class="flex gap-2 mt-auto">
+              <a href="https://github.com/DevisWisley/Kalkulator-Sederhana" class="btn btn-sm btn-primary flex-1"><i class="fa-brands fa-github me-1"></i> Source Code</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="bg-white rounded-lg shadow hover-card container mx-auto my-10 p-6" data-aos="fade-up">
+      <h2 class="text-3xl font-bold mb-6 text-blue-700 text-center">My Skills</h2>
+      <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-6 text-center">
+        
+        <div class="bg-gray-100 p-4 rounded shadow hover:scale-105 transition flex flex-col items-center">
+          <img src="https://github.com/tandpfun/skill-icons/raw/main/icons/Arduino.svg" alt="Arduino" class="w-12 h-12 mb-2">
+          <span>Arduino</span>
+        </div>
+
+        <div class="bg-gray-100 p-4 rounded shadow hover:scale-105 transition flex flex-col items-center">
+          <img src="https://alternative.me/media/256/balsamiq-icon-6ftiowpe16a4e8iu-c.png" alt="Balsamiq Wireframes" class="w-12 h-12 mb-2">
+          <span>Balsamiq Wireframes</span>
+        </div>
+
+        <div class="bg-gray-100 p-4 rounded shadow hover:scale-105 transition flex flex-col items-center">
+          <img src="https://github.com/tandpfun/skill-icons/raw/main/icons/Bootstrap.svg" alt="Bootstrap" class="w-12 h-12 mb-2">
+          <span>Bootstrap</span>
+        </div>
+
+        <div class="bg-gray-100 p-4 rounded shadow hover:scale-105 transition flex flex-col items-center">
+          <img src="https://github.com/tandpfun/skill-icons/raw/main/icons/CPP.svg" alt="C++" class="w-12 h-12 mb-2">
+          <span>C++</span>
+        </div>
+
+        <div class="bg-gray-100 p-4 rounded shadow hover:scale-105 transition flex flex-col items-center">
+          <img src="https://github.com/tandpfun/skill-icons/raw/main/icons/CS.svg" alt="C#" class="w-12 h-12 mb-2">
+          <span>C#</span>
+        </div>
+
+        <div class="bg-gray-100 p-4 rounded shadow hover:scale-105 transition flex flex-col items-center">
+          <img src="https://github.com/tandpfun/skill-icons/raw/main/icons/CSS.svg" alt="CSS" class="w-12 h-12 mb-2">
+          <span>CSS</span>
+        </div>
+
+        <div class="bg-gray-100 p-4 rounded shadow hover:scale-105 transition flex flex-col items-center">
+          <img src="https://th.bing.com/th/id/OIP.Tb5TmC5mk6BkMw0jtPoFWgHaHa?rs=1&pid=ImgDetMain" alt="Camtasia" class="w-12 h-12 mb-2">
+          <span>Camtasia</span>
+        </div>
+
+        <div class="bg-gray-100 p-4 rounded shadow hover:scale-105 transition flex flex-col items-center">
+          <img src="https://uxwing.com/wp-content/themes/uxwing/download/brands-and-social-media/capcut-icon.png" alt="CapCut" class="w-12 h-12 mb-2">
+          <span>CapCut</span>
+        </div>
+
+        <div class="bg-gray-100 p-4 rounded shadow hover:scale-105 transition flex flex-col items-center">
+          <img src="https://upload.wikimedia.org/wikipedia/en/d/dc/Cisco_Packet_Tracer_Icon.png" alt="Cisco Packet Tracer" class="w-12 h-12 mb-2">
+          <span>Cisco Packet Tracer</span>
+        </div>
+
+        <div class="bg-gray-100 p-4 rounded shadow hover:scale-105 transition flex flex-col items-center">
+          <img src="https://th.bing.com/th/id/R.9039037b85ae7438352cb7c2011fecd6?rik=%2byT6%2fLt0yfS7bw&riu=http%3a%2f%2fwww.logotypes101.com%2flogos%2f380%2f7204D1895900C6CF3970B8BE7F4FDE96%2fcorel_draw_x7.png&ehk=7cOcrmUbBceYm6wOO%2bdqi%2fZ04fwlp4%2fKiKyuiJzEQQY%3d&risl=&pid=ImgRaw&r=0" alt="CorelDraw" class="w-12 h-12 mb-2">
+          <span>CorelDraw</span>
+        </div>
+
+        <div class="bg-gray-100 p-4 rounded shadow hover:scale-105 transition flex flex-col items-center">
+          <img src="https://github.com/tandpfun/skill-icons/raw/main/icons/Dart-Dark.svg" alt="Dart" class="w-12 h-12 mb-2">
+          <span>Dart</span>
+        </div>
+
+        <div class="bg-gray-100 p-4 rounded shadow hover:scale-105 transition flex flex-col items-center">
+          <img src="https://community.dbdiagram.io/uploads/default/original/1X/e74cdeee58b4327b87f9eac37493e349dce88050.png" alt="dbdiagram.io" class="w-12 h-12 mb-2">
+          <span>dbdiagram.io</span>
+        </div>
+
+        <div class="bg-gray-100 p-4 rounded shadow hover:scale-105 transition flex flex-col items-center">
+          <img src="https://creazilla-store.fra1.digitaloceanspaces.com/icons/3236765/figma-icon-md.png" alt="Figma" class="w-12 h-12 mb-2">
+          <span>Figma</span>
+        </div>
+
+        <div class="bg-gray-100 p-4 rounded shadow hover:scale-105 transition flex flex-col items-center">
+          <img src="https://github.com/tandpfun/skill-icons/raw/main/icons/GoLang.svg" alt="Golang" class="w-12 h-12 mb-2">
+          <span>Golang</span>
+        </div>
+
+        <div class="bg-gray-100 p-4 rounded shadow hover:scale-105 transition flex flex-col items-center">
+          <img src="https://github.com/tandpfun/skill-icons/raw/main/icons/Lua-Dark.svg" alt="Lua" class="w-12 h-12 mb-2">
+          <span>Lua</span>
+        </div>
+
+        <div class="bg-gray-100 p-4 rounded shadow hover:scale-105 transition flex flex-col items-center">
+          <img src="https://files.readme.io/17d4a23-miro-logo-color-square.png" alt="Miro" class="w-12 h-12 mb-2">
+          <span>Miro</span>
+        </div>
+
+        <div class="bg-gray-100 p-4 rounded shadow hover:scale-105 transition flex flex-col items-center">
+          <img src="https://shot.huntscreens.com/logos/1731110014027-bhgu8eowkaq.png" alt="Moqups" class="w-12 h-12 mb-2">
+          <span>Moqups</span>
+        </div>
+
+        <div class="bg-gray-100 p-4 rounded shadow hover:scale-105 transition flex flex-col items-center">
+          <img src="https://github.com/tandpfun/skill-icons/raw/main/icons/HTML.svg" alt="HTML" class="w-12 h-12 mb-2">
+          <span>HTML</span>
+        </div>
+
+        <div class="bg-gray-100 p-4 rounded shadow hover:scale-105 transition flex flex-col items-center">
+          <img src="https://icons.veryicon.com/png/o/business/vscode-program-item-icon/json-5.png" alt="JSON" class="w-12 h-12 mb-2">
+          <span>JSON</span>
+        </div>
+
+        <div class="bg-gray-100 p-4 rounded shadow hover:scale-105 transition flex flex-col items-center">
+          <img src="https://github.com/tandpfun/skill-icons/raw/main/icons/Java-Dark.svg" alt="Java" class="w-12 h-12 mb-2">
+          <span>Java</span>
+        </div>
+
+        <div class="bg-gray-100 p-4 rounded shadow hover:scale-105 transition flex flex-col items-center">
+          <img src="https://github.com/tandpfun/skill-icons/raw/main/icons/JavaScript.svg" alt="JavaScript" class="w-12 h-12 mb-2">
+          <span>JavaScript</span>
+        </div>
+
+        <div class="bg-gray-100 p-4 rounded shadow hover:scale-105 transition flex flex-col items-center">
+          <img src="https://github.com/tandpfun/skill-icons/raw/main/icons/JQuery.svg" alt="jQuery" class="w-12 h-12 mb-2">
+          <span>jQuery</span>
+        </div>
+
+        <div class="bg-gray-100 p-4 rounded shadow hover:scale-105 transition flex flex-col items-center">
+          <img src="https://github.com/tandpfun/skill-icons/raw/main/icons/Less-Dark.svg" alt="Less" class="w-12 h-12 mb-2">
+          <span>Less</span>
+        </div>
+
+        <div class="bg-gray-100 p-4 rounded shadow hover:scale-105 transition flex flex-col items-center">
+          <img src="https://github.com/tandpfun/skill-icons/raw/main/icons/Markdown-Dark.svg" alt="Markdown" class="w-12 h-12 mb-2">
+          <span>Markdown</span>
+        </div>
+
+        <div class="bg-gray-100 p-4 rounded shadow hover:scale-105 transition flex flex-col items-center">
+          <img src="https://uxwing.com/wp-content/themes/uxwing/download/brands-and-social-media/microsoft-access-icon.png" alt="Microsoft Access" class="w-12 h-12 mb-2">
+          <span>Microsoft Access</span>
+        </div>
+
+        <div class="bg-gray-100 p-4 rounded shadow hover:scale-105 transition flex flex-col items-center">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Microsoft_Office_Word_%282019%E2%80%93present%29.svg/2203px-Microsoft_Office_Word_%282019%E2%80%93present%29.svg.png" alt="Microsoft Word" class="w-12 h-12 mb-2">
+          <span>Microsoft Word</span>
+        </div>
+
+        <div class="bg-gray-100 p-4 rounded shadow hover:scale-105 transition flex flex-col items-center">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Microsoft_Office_Excel_%282019%E2%80%93present%29.svg/826px-Microsoft_Office_Excel_%282019%E2%80%93present%29.svg.png" alt="Microsoft Excel" class="w-12 h-12 mb-2">
+          <span>Microsoft Excel</span>
+        </div>
+
+        <div class="bg-gray-100 p-4 rounded shadow hover:scale-105 transition flex flex-col items-center">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Microsoft_Office_PowerPoint_%282019%E2%80%93present%29.svg/2203px-Microsoft_Office_PowerPoint_%282019%E2%80%93present%29.svg.png" alt="Microsoft PowerPoint" class="w-12 h-12 mb-2">
+          <span>Microsoft PowerPoint</span>
+        </div>
+
+        <div class="bg-gray-100 p-4 rounded shadow hover:scale-105 transition flex flex-col items-center">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Microsoft_Project_%282019%E2%80%93present%29.svg/275px-Microsoft_Project_%282019%E2%80%93present%29.svg.png" alt="Microsoft Project" class="w-12 h-12 mb-2">
+          <span>Microsoft Project</span>
+        </div>
+
+        <div class="bg-gray-100 p-4 rounded shadow hover:scale-105 transition flex flex-col items-center">
+          <img src="https://github.com/tandpfun/skill-icons/raw/main/icons/MySQL-Dark.svg" alt="MySQL" class="w-12 h-12 mb-2">
+          <span>MySQL</span>
+        </div>
+
+        <div class="bg-gray-100 p-4 rounded shadow hover:scale-105 transition flex flex-col items-center">
+          <img src="https://github.com/tandpfun/skill-icons/raw/main/icons/NextJS-Dark.svg" alt="Next.js" class="w-12 h-12 mb-2">
+          <span>Next.js</span>
+        </div>
+
+        <div class="bg-gray-100 p-4 rounded shadow hover:scale-105 transition flex flex-col items-center">
+          <img src="https://github.com/tandpfun/skill-icons/raw/main/icons/NodeJS-Dark.svg" alt="Node" class="w-12 h-12 mb-2">
+          <span>Node</span>
+        </div>
+
+        <div class="bg-gray-100 p-4 rounded shadow hover:scale-105 transition flex flex-col items-center">
+          <img src="https://github.com/tandpfun/skill-icons/raw/main/icons/PHP-Dark.svg" alt="PHP" class="w-12 h-12 mb-2">
+          <span>PHP</span>
+        </div>
+
+        <div class="bg-gray-100 p-4 rounded shadow hover:scale-105 transition flex flex-col items-center">
+          <img src="https://github.com/tandpfun/skill-icons/raw/main/icons/Python-Dark.svg" alt="Python" class="w-12 h-12 mb-2">
+          <span>Python</span>
+        </div>
+
+        <div class="bg-gray-100 p-4 rounded shadow hover:scale-105 transition flex flex-col items-center">
+          <img src="https://github.com/tandpfun/skill-icons/raw/main/icons/Regex-Dark.svg" alt="Regex" class="w-12 h-12 mb-2">
+          <span>Regex</span>
+        </div>
+
+        <div class="bg-gray-100 p-4 rounded shadow hover:scale-105 transition flex flex-col items-center">
+          <img src="https://github.com/tandpfun/skill-icons/raw/main/icons/React-Dark.svg" alt="React" class="w-12 h-12 mb-2">
+          <span>React</span>
+        </div>
+
+        <div class="bg-gray-100 p-4 rounded shadow hover:scale-105 transition flex flex-col items-center">
+          <img src="https://github.com/tandpfun/skill-icons/raw/main/icons/SVG-Dark.svg" alt="SVG" class="w-12 h-12 mb-2">
+          <span>SVG</span>
+        </div>
+
+        <div class="bg-gray-100 p-4 rounded shadow hover:scale-105 transition flex flex-col items-center">
+          <img src="https://github.com/tandpfun/skill-icons/raw/main/icons/Sass.svg" alt="SASS" class="w-12 h-12 mb-2">
+          <span>SASS</span>
+        </div>
+
+        <div class="bg-gray-100 p-4 rounded shadow hover:scale-105 transition flex flex-col items-center">
+          <img src="https://github.com/tandpfun/skill-icons/raw/main/icons/SQLite.svg" alt="SQLite" class="w-12 h-12 mb-2">
+          <span>SQLite</span>
+        </div>
+
+        <div class="bg-gray-100 p-4 rounded shadow hover:scale-105 transition flex flex-col items-center">
+          <img src="https://github.com/tandpfun/skill-icons/raw/main/icons/Java-Dark.svg" alt="Smali" class="w-12 h-12 mb-2">
+          <span>Smali</span>
+        </div>
+
+        <div class="bg-gray-100 p-4 rounded shadow hover:scale-105 transition flex flex-col items-center">
+          <img src="https://cdn.icon-icons.com/icons2/1381/PNG/512/staruml_94078.png" alt="StarUML" class="w-12 h-12 mb-2">
+          <span>StarUML</span>
+        </div>
+
+        <div class="bg-gray-100 p-4 rounded shadow hover:scale-105 transition flex flex-col items-center">
+          <img src="https://github.com/tandpfun/skill-icons/raw/main/icons/TailwindCSS-Dark.svg" alt="Tailwind CSS" class="w-12 h-12 mb-2">
+          <span>Tailwind CSS</span>
+        </div>
+
+        <div class="bg-gray-100 p-4 rounded shadow hover:scale-105 transition flex flex-col items-center">
+          <img src="https://creazilla-store.fra1.digitaloceanspaces.com/icons/3259572/vb-icon-md.png" alt="VB.NET" class="w-12 h-12 mb-2">
+          <span>VB.NET</span>
+        </div>
+
+        <div class="bg-gray-100 p-4 rounded shadow hover:scale-105 transition flex flex-col items-center">
+          <img src="https://static.macupdate.com/products/16945/m/visual-paradigm-logo.png?v=1618907405" alt="Visual Paradigm" class="w-12 h-12 mb-2">
+          <span>Visual Paradigm</span>
+        </div>
+
+        <div class="bg-gray-100 p-4 rounded shadow hover:scale-105 transition flex flex-col items-center">
+          <img src="https://raw.githubusercontent.com/nrlquaker/winbox-mac/master/icon.png" alt="Winbox" class="w-12 h-12 mb-2">
+          <span>Winbox</span>
+        </div>
+
+        <div class="bg-gray-100 p-4 rounded shadow hover:scale-105 transition flex flex-col items-center">
+          <img src="https://images-eds-ssl.xboxlive.com/image?url=4rt9.lXDC4H_93laV1_eHHFT949fUipzkiFOBH3fAiZZUCdYojwUyX2aTonS1aIwMrx6NUIsHfUHSLzjGJFxxk0laNl49EbfvDury05y8H0_sfFmtGkHCEw_mQ3u9xA.X6wpPgs6fkihm__NCJOMzwe7zDIHePLdYdVw7imRkfY-&format=source" alt="Wondershare Edraw Max" class="w-12 h-12 mb-2">
+          <span>Wondershare Edraw Max</span>
+        </div>
+
+        <div class="bg-gray-100 p-4 rounded shadow hover:scale-105 transition flex flex-col items-center">
+          <img src="https://cdn1.iconfinder.com/data/icons/hawcons/32/699748-icon-102-document-file-xml-1024.png" alt="XML" class="w-12 h-12 mb-2">
+          <span>XML</span>
+        </div>
+        
+      </div>
+    </section>
+
+    <!-- Contact Us -->
+    <section id="contact" class="bg-white rounded-lg shadow hover-card container mx-auto my-10 p-6" data-aos="fade-up">
+      <h2 class="text-3xl font-bold mb-6 text-blue-700 text-center">Contact Us</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <form id="contactForm" class="space-y-4" data-aos="fade-right">
+
+          <!-- Nama -->
+          <div class="flex items-center gap-3">
+            <i class="fa-solid fa-user text-gray-500 text-xl w-8 text-center"></i>
+            <input type="text" id="inputNama" class="form-control flex-1 border rounded px-3 py-2" placeholder="Masukkan nama Anda">
+          </div>
+
+          <!-- Tanggal Lahir -->
+          <div class="flex items-center gap-3">
+            <i class="fa-regular fa-calendar text-gray-500 text-xl w-8 text-center"></i>
+            <input type="date" id="inputTanggal" class="form-control flex-1 border rounded px-3 py-2">
+          </div>
+
+          <!-- Jenis Kelamin -->
+          <div class="flex items-center gap-3">
+            <i class="fa-solid fa-venus-mars text-gray-500 text-xl w-8 text-center"></i>
+            <select id="inputGender" class="form-select flex-1 border rounded px-3 py-2">
+              <option value="">Pilih jenis kelamin</option>
+              <option>Laki-laki</option>
+              <option>Perempuan</option>
+            </select>
+          </div>
+
+          <!-- Pesan -->
+          <div class="flex items-start gap-3">
+            <i class="fa-solid fa-message text-gray-500 text-xl w-8 text-center mt-2"></i>
+            <textarea id="inputPesan" class="form-control flex-1 border rounded px-3 py-2" rows="4"     placeholder="Tulis pesan Anda"></textarea>
+          </div>
+
+          <!-- Tombol Kirim -->
+          <div>
+            <button type="submit" class="btn btn-primary w-full md:w-auto flex items-center justify-center    gap-2">
+              <i class="fa-solid fa-paper-plane"></i> Kirim
+            </button>
+          </div>
+        </form>
+
+        <!-- Output -->
+        <div class="bg-gray-50 p-4 rounded shadow space-y-3" data-aos="fade-left">
+          <p><strong>Current Time:</strong> <span id="currentTime"></span></p>
+          <p><strong>Nama:</strong> <span id="outputNama">-</span></p>
+          <p><strong>Tanggal Lahir:</strong> <span id="outputTanggal">-</span></p>
+          <p><strong>Jenis Kelamin:</strong> <span id="outputGender">-</span></p>
+          <p><strong>Pesan:</strong> <span id="outputPesan">-</span></p>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- Footer -->
+  <footer class="bg-blue-900 text-white py-4 mt-auto" data-aos="fade-up">
+    <div class="container mx-auto text-center">
+      <p class="mb-2">&copy; 2025 Devis Wisley Situmorang. All Rights Reserved.</p>
+      <div class="flex justify-center gap-4 text-lg">
+        <a href="https://codepen.io/DevisWisley/pens/public" class="text-white hover:text-gray-400"><i class="fab fa-codepen"></i></a>
+        <a href="https://www.facebook.com/devis.wisley/" class="text-white hover:text-blue-500"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://www.instagram.com/deviswisley/" class="text-white hover:text-pink-500"><i class="fab fa-instagram"></i></a>
+        <a href="https://github.com/DevisWisley" class="text-white hover:text-gray-300"><i class="fab fa-github"></i></a>
+        <a href="mailto:example@gmail.com" class="text-white hover:text-red-500"><i class="fas fa-envelope  "></i></a>
+        <a href="https://www.linkedin.com/in/deviswisley/" class="text-white hover:text-blue-400"><i class="fab fa-linkedin"></i></a>
+        <a href="https://t.me/deviswisley" class="text-white hover:text-blue-300"><i class="fab fa-telegram"></i></a>
+        <a href="https://threads.net/@deviswisley" class="text-white hover:text-black"><i class="fab fa-threads"></i></a>
+        <a href="https://www.tiktok.com/@deviswisleysitumorang" class="text-white hover:text-gray-200"><i class="fab fa-tiktok"></i></a>
+        <a href="https://x.com/DevisWisley" class="text-white hover:text-blue-400"><i class="fa-brands fa-x-twitter"></i></a>
+        <a href="https://api.whatsapp.com/send?phone=6282274107967" class="text-white hover:text-green-400"><i class="fab fa-whatsapp"></i></a>
+      </div>
+    </div>
+  </footer>
+</div>
+
+<!-- AOS JS -->
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script src="js/script.js"></script>
+
+</body>
+</html>
